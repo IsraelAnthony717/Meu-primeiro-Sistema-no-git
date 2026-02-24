@@ -1,0 +1,159 @@
+<link rel="stylesheet" href="lseleitor.css">
+<div class="header">
+    <div>
+        <h1>Gestão e Listagem de Eleitores</h1>
+        <p>Base de dados unificada nacional</p>
+    </div>
+    <div class="sync">SINCRONIZAÇÃO EM TEMPO REAL</div>
+</div>
+
+<div class="card">
+    <div class="stats">
+        <div class="stat">
+            <div>
+                <div class="stat-label">TOTAL REGISTRADOS</div>
+                <div class="stat-number">14,502,391</div>
+            </div>
+        </div>
+
+        <div class="stat">
+            <div>
+                <div class="stat-label">TOTAL VOTOU</div>
+                <div class="stat-number">8,934,102</div>
+            </div>
+        </div>
+
+        <div class="stat">
+            <div>
+                <div class="stat-label">PARTICIPAÇÃO</div>
+                <div class="stat-number">61.6%</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="controls">
+        <input placeholder="Buscar por Nome, BI ou Município...">
+        <select>
+            <option>Todas as Províncias</option>
+        </select>
+        <button class="secondary">Filtros Avançados</button>
+        <button class="primary">+ Novo Registro</button>
+    </div>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>ELEITOR / NOME COMPLETO</th>
+                <th>BI (IDENTIDADE)</th>
+                <th>PROVÍNCIA</th>
+                <th>MUNICÍPIO</th>
+                <th>MESA DE VOTO</th>
+                <th>STATUS DE VOTO</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="user">
+                    <div class="avatar">AM</div>
+                    <div>
+                        António Manuel<br>
+                        <span class="small">Registrado em 2018</span>
+                    </div>
+                </td>
+                <td>004829182LA042</td>
+                <td>Luanda</td>
+                <td>Belas</td>
+                <td>Mesa #402</td>
+                <td><span class="badge votou">Votou</span></td>
+            </tr>
+
+            <tr>
+                <td class="user">
+                    <div class="avatar">JS</div>
+                    <div>
+                        Joana Silva<br>
+                        <span class="small">Registrado em 2020</span>
+                    </div>
+                </td>
+                <td>002193847BE031</td>
+                <td>Benguela</td>
+                <td>Lobito</td>
+                <td>Mesa #112</td>
+                <td><span class="badge pendente">Pendente</span></td>
+            </tr>
+
+            <tr>
+                <td class="user">
+                    <div class="avatar">CP</div>
+                    <div>
+                        Carlos Perreira<br>
+                        <span class="small">Registrado em 2020</span>
+                    </div>
+                </td>
+                <td>005929182LA042</td>
+                <td>Luanda</td>
+                <td>Viana</td>
+                <td>Mesa #891</td>
+                <td><span class="badge votou">Votou</span></td>
+            </tr>
+
+            <tr>
+                <td class="user">
+                    <div class="avatar">ML</div>
+                    <div>
+                        Maria de Lurdes<br>
+                        <span class="small">Registrado em 2022</span>
+                    </div>
+                </td>
+                <td>004829182LA042</td>
+                <td>Huambo</td>
+                <td>caála</td>
+                <td>Mesa #055</td>
+                <td><span class="badge pe">Pendente</span></td>
+            </tr>
+
+            <tr>
+                <td class="user">
+                    <div class="avatar">FG</div>
+                    <div>
+                        Fernando Gomes<br>
+                        <span class="small">Registrado em 2016</span>
+                    </div>
+                </td>
+                <td>001929182CA042</td>
+                <td>Cabinda</td>
+                <td>Cabinda</td>
+                <td>Mesa #203</td>
+                <td><span class="badge votou">Votou</span></td>
+            </tr>
+
+            <tr>
+                <td class="user">
+                    <div class="avatar">AC</div>
+                    <div>
+                        Ana Costa<br>
+                        <span class="small">Registrado em 2019</span>
+                    </div>
+                </td>
+                <td>006729182HL042</td>
+                <td>Huíla</td>
+                <td>Lubango</td>
+                <td>Mesa #612</td>
+                <td><span class="badge votou">Votou</span></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="footer">
+        <div>Mostrando 1-6 de 14.5M resultados</div>
+        <div class="pagination">
+            <div class="page active">1</div>
+            <div class="page">2</div>
+            <div class="page">3</div>
+            <div class="page">...</div>
+            <div class="page">100</div>
+        </div>
+    </div>
+</div>

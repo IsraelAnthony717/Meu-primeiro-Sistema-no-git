@@ -1,0 +1,184 @@
+:host{
+  --bg:#0c1424;
+  --card:#1a2437;
+  --card-2:#1f2b40;
+  --border:rgba(255,255,255,.08);
+  --text:#ffffff;
+  --muted:#9aa4b2;
+  --green:#2dd4bf;
+  --yellow:#f5b301;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto;
+}
+
+body{
+  background:linear-gradient(180deg,#0b1323,#0a1120);
+  color:var(--text);
+}
+
+.container{
+  background-color: var(--bg);
+  max-width:1300px;
+  margin:auto;
+  padding:40px;
+  height: 100%;
+  width: 100%;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:24px;
+}
+
+.io {
+  color: #dfdfdf;
+}
+
+/* CARD */
+.card{
+  background:linear-gradient(180deg,var(--card),var(--card-2));
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:24px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  min-height:520px;
+}
+
+/* HEADER */
+.header{
+  display:flex;
+  gap:16px;
+  align-items:flex-start;
+}
+
+.avatar{
+  width:70px;
+  height:96px;
+  border-radius:50%;
+  background:linear-gradient(135deg,#f5f3c4,#b7c7a3);
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.15);
+}
+
+.avatar.maria{
+  background:linear-gradient(135deg,#cde6da,#7aa9a5);
+}
+
+.avatar.carlos{
+  background:linear-gradient(135deg,#f6d4b8,#e6a77e);
+}
+
+.info{
+  flex:1;
+}
+
+.name-row{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.name{
+  font-size:20px;
+  font-weight:700;
+}
+
+.status{
+  margin-left:auto;
+  background:rgba(45,212,191,.15);
+  color:var(--green);
+  padding:4px 10px;
+  border-radius:8px;
+  font-size:12px;
+  font-weight:600;
+}
+
+/* PARTIDO */
+.party{
+  margin-top:6px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  color:var(--muted);
+  font-size:14px;
+}
+
+.party span{
+  width:22px;
+  height:22px;
+  border-radius:4px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:11px;
+  font-weight:700;
+  color:#fff;
+}
+
+.pdu{ background:#2563eb; }
+.ad{ background:#dc2626; }
+.fr{ background:#ca8a04; }
+
+/* TEXTO */
+.desc{
+  margin-top:18px;
+  color:var(--muted);
+  line-height:1.6;
+  font-size:14.5px;
+}
+
+/* TAGS */
+.tags{
+  display:flex;
+  gap:24px;
+  margin-top:20px;
+  font-size:14px;
+  color:#cbd5e1;
+}
+
+/* FOOTER */
+.footer{
+  background-color: #121824;
+  margin-top:30px;
+  padding: 18px;
+  border-top: 1px solid rgb(58, 58, 58);
+  text-align:center;
+  border-radius: 0 18px;
+}
+
+.lock{
+  width:44px;
+  height:44px;
+  margin:auto;
+  border-radius:50%;
+  background:rgba(245,179,1,.15);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:var(--yellow);
+  font-size:20px;
+  margin-bottom:12px;
+}
+
+.footer h4{
+  font-size:14px;
+  letter-spacing:1px;
+}
+
+.footer p{
+  margin-top:4px;
+  font-size:12px;
+  color:var(--muted);
+}
+
+/* RESPONSIVO */
+@media(max-width:600px){
+  .container{ padding:24px; }
+}

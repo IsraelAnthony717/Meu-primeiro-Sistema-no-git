@@ -1,0 +1,44 @@
+<body>
+<div class="dashboard">
+  <!-- CARD GÊNERO DINÂMICO -->
+  <div class="card gender" *ngIf="genderData">
+    <h2 style="color: aliceblue;"><i class="fa-solid fa-chart-pie card-icon"></i>Distribuição por Gênero</h2>
+    <div class="donut"></div>
+    <span class="apurado">{{ genderData.totalApuradoPercentage }} <br> Apurado</span>
+    
+    <div class="gender-info">
+      <div class="info-box">
+        <h3><span class="dot pink"></span> Feminino</h3>
+        <strong>{{ genderData.female.count }}</strong>
+        <span>{{ genderData.female.percentage }}</span>
+      </div>
+      <div class="info-box">
+        <h3><span class="dot blue"></span> Masculino</h3>
+        <strong>{{ genderData.male.count }}</strong>
+        <span>{{ genderData.male.percentage }}</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARD FAIXA ETÁRIA DINÂMICO -->
+  <div class="carde" *ngIf="ageData">
+    <div class="card age">
+      <h1 class="title"><i id="grafico" class="fa-solid fa-chart-column card-icon"></i>Participação por Faixa Etária</h1>
+      <div class="legend">
+        <span style="color:blue">● 2020</span>
+        <span style="color:cyan">● 2024</span>
+      </div>
+      
+      <div class="bars">
+        <div class="group" *ngFor="let group of ageData.ageGroups">
+          <div class="bar-wrapper">
+            <div class="bar blue" [style.height.px]="group.value2020"></div>
+            <div class="bar cyan" [style.height.px]="group.value2024"></div>
+          </div>
+          <div class="label" [innerHTML]="group.label"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>

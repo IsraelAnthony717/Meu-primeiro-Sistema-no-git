@@ -1,0 +1,38 @@
+<body>
+<div class="card">
+  <div class="header">
+    <div class="title">
+      <h2><i class="fa-solid fa-chart-line card-icon"></i>Fluxo de Votação por Hora</h2>
+      <span>Volume de votos processados em tempo real</span>
+    </div>
+    <div class="buttons">
+      <button class="btn" 
+              [class.active]="selectedDate === 'Hoje'"
+              (click)="loadFlowData('Hoje')">Hoje</button>
+      <button class="btn" 
+              [class.active]="selectedDate === 'Ontem'"
+              (click)="loadFlowData('Ontem')">Ontem</button>
+    </div>
+  </div>
+
+  <div class="chart" *ngIf="flowData">
+    <svg viewBox="0 0 1000 300" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="gradientArea" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="blue"/>
+          <stop offset="100%" stop-color="red" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      
+      <!-- O 'd' do path deve ser gerado dinamicamente no TS para um gráfico real. 
+           Aqui mantemos a estrutura, mas o ideal seria vincular a uma função que gera o path. -->
+      <path class="area" d="M 0 260 L 120 200 L 240 160 L 360 120 L 480 140 L 600 130 L 720 180 L 840 220 L 1000 260 L 1000 300 L 0 300 Z" />
+      <path class="line" d="M 0 260 L 120 200 L 240 160 L 360 120 L 480 140 L 600 130 L 720 180 L 840 220 L 1000 260" />
+      
+      <!-- Exemplo de ponto dinâmico se tivermos dados -->
+      <circle class="circle" cx="360" cy="120" r="7"/>
+      <line class="vertical-line" x1="720" y1="0" x2="720" y2="300"/>
+    </svg>
+  </div>
+</div>
+</body>

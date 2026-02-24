@@ -1,0 +1,185 @@
+:host{
+  --bg-main:#0c1424;
+  --bg-card:#1a2437;
+  --bg-card-soft:#1f2b40;
+  --text-main:#ffffff;
+  --text-muted:#9aa4b2;
+  --accent:#f5b301;
+  --border-soft:rgba(255,255,255,0.08);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto;
+}
+
+body{
+  background:linear-gradient(180deg,#0c1424,#0b1220);
+  color:var(--text-main);
+}
+
+/* CONTAINER */
+.wrapper{
+  padding:40px;
+  max-width:1300px;
+  margin:auto;
+}
+
+/* TOPO */
+.top{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:20px;
+}
+
+.title h1{
+  font-size:32px;
+  font-weight:700;
+  margin-bottom:10px;
+}
+
+.title p{
+  max-width:600px;
+  color:var(--text-muted);
+  line-height:1.5;
+}
+
+/* SEARCH */
+.search{
+  position:relative;
+  min-width:320px;
+}
+
+.search input{
+  width:100%;
+  padding:14px 16px 14px 44px;
+  border-radius:14px;
+  border:1px solid var(--border-soft);
+  background:var(--bg-card);
+  color:#fff;
+  outline:none;
+}
+
+.search::before{
+  content:"🔍";
+  position:absolute;
+  left:14px;
+  top:50%;
+  transform:translateY(-50%);
+  opacity:.6;
+}
+
+/* CARDS */
+.cards{
+  margin-top:35px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:linear-gradient(180deg,var(--bg-card),var(--bg-card-soft));
+  border-radius:16px;
+  padding:22px;
+  border:1px solid var(--border-soft);
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+
+.card.small{
+  max-width:390px;
+}
+
+.io {
+  color: #dfdfdf;
+}
+
+.icon{
+  width:42px;
+  height:42px;
+  border-radius:12px;
+  background:rgba(255,255,255,0.08);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:20px;
+}
+
+.card h4{
+  font-size:13px;
+  color:var(--text-muted);
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+
+.card span{
+  font-size:28px;
+  font-weight:700;
+  display:block;
+  margin-top:6px;
+}
+
+/* MODO SEGURO */
+.secure{
+  flex:1;
+  background:linear-gradient(180deg,#202c42,#1b263a);
+  border-radius:18px;
+  border:1px solid var(--border-soft);
+  padding:24px;
+  display:flex;
+  align-items:flex-start;
+  gap:18px;
+}
+
+.secure .shield{
+  width:46px;
+  height:46px;
+  border-radius:14px;
+  background:rgba(245,179,1,.15);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:22px;
+  color:var(--accent);
+}
+
+.secure h3{
+  color:var(--accent);
+  font-size:18px;
+  margin-bottom:6px;
+}
+
+.secure p{
+  color:var(--text-muted);
+  line-height:1.5;
+  font-size:14px;
+}
+
+/* RESPONSIVO */
+@media(max-width:900px){
+  .top{
+    flex-direction:column;
+  }
+
+  .search{
+    width:100%;
+  }
+
+  .card.small{
+    max-width:100%;
+  }
+}
+
+@media(max-width:500px){
+  .wrapper{
+    padding:24px;
+  }
+
+  .title h1{
+    font-size:26px;
+  }
+}

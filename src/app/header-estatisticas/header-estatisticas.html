@@ -1,0 +1,33 @@
+<body>
+<header class="topbar" *ngIf="headerData">
+  <div class="left">
+    <button class="back">←</button>
+
+    <div class="titles">
+      <div class="title-row">
+        <h1>{{ headerData.title }}</h1>
+        <span class="badge">AO VIVO</span>
+      </div>
+      <p class="sub">
+        ID: {{ headerData.id }} • Atualizado: {{ headerData.updatedAt }}
+      </p>
+    </div>
+  </div>
+
+  <div class="right">
+    <div class="tabs">
+      <button class="tab" 
+              [class.active]="headerData.scope === 'Nacional'"
+              (click)="changeScope('Nacional')">Nacional</button>
+      <button class="tab" 
+              [class.active]="headerData.scope === 'Provincial'"
+              (click)="changeScope('Provincial')">Provincial</button>
+      <button class="tab" 
+              [class.active]="headerData.scope === 'Municipal'"
+              (click)="changeScope('Municipal')">Municipal</button>
+    </div>
+
+    <button class="export">⬇ Exportar CSV</button>
+  </div>
+</header>
+</body>

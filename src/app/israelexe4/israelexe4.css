@@ -1,0 +1,8 @@
+*{
+    background-color: coral;
+}
+.quadrado{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(17, 125, 226);
+}

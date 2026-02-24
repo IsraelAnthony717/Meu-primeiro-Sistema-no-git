@@ -1,0 +1,32 @@
+<body>
+<div class="dashboard">
+  <!-- Iteração dinâmica sobre os cartões de estatística vindos do back-end -->
+  <div class="card" *ngFor="let card of cards">
+    <div class="top">
+      <div class="title">{{ card.title }}</div>
+      <i [class]="card.icon + ' icon'"></i>
+      <div class="badge" [ngClass]="card.badgeType === 'up' ? 'up' : 'down'">
+        {{ card.badgeValue }}
+      </div>
+    </div>
+
+    <div class="value">
+      {{ card.value }} 
+      <span class="sub" *ngIf="card.subValue">{{ card.subValue }}</span>
+    </div>
+    <div class="sub">{{ card.subText }}</div>
+
+    <div class="progress" *ngIf="card.progressBarWidth">
+      <div class="bar" 
+           [ngClass]="card.progressBarColor" 
+           [style.width]="card.progressBarWidth">
+      </div>
+    </div>
+
+    <div class="efficiency" *ngIf="card.efficiencyText">
+      <div class="dot"></div>
+      {{ card.efficiencyText }}
+    </div>
+  </div>
+</div>
+</body>

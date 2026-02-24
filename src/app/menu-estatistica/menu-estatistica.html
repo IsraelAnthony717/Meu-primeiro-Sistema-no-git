@@ -1,0 +1,82 @@
+<body class="dark">
+  <div class="container">
+    <aside>
+      <div class="box1CNE">
+        <ul>
+          <li>
+            <button class="butoncne">
+              <span class="material-symbols-outlined" style="font-size: 1.25rem;"><i class="fa-solid fa-vote-yea card-icon"></i></span>
+            </button>
+            <h1 class="title">CNE Premium</h1>
+          </li>
+        </ul>
+      </div>
+
+      <nav>
+        <!-- Perfil dinâmico -->
+        <ul *ngIf="userProfile">
+          <li>
+            <div class="perfil">
+              <i><div class="user"></div></i>
+              <div class="titleUser">
+                <span class="adm">{{ userProfile.username }}</span>
+                <span class="nivel">{{ userProfile.level }}</span>
+              </div>
+            </div>
+          </li>
+        </ul>
+
+        <!-- Links de navegação -->
+        <ul>
+          <li>
+            <div class="links">
+              <a href="#" class="nav-item nav-item-active">
+                <i class="fa-solid fa-tachometer-alt card-icon"></i>
+                <span class="box3">Dashboard</span>
+              </a>
+              <a href="#" class="nav-item nav-item-inactive">
+                <i class="fa-solid fa-users card-icon"></i>
+                <span class="box3">Eleitores</span>
+              </a>
+              <a href="#" class="nav-item nav-item-inactive">
+                <i class="fa-solid fa-user-tie card-icon"></i>
+                <span class="box3">Candidatos</span>
+              </a>
+              <a href="#" class="nav-item nav-item-inactive">
+                <i class="fa-solid fa-chart-pie card-icon"></i>
+                <span class="box3">Estatísticas</span>
+              </a>
+            </div>
+          </li>
+        </ul>
+
+        <!-- Área segurança -->
+        <ul>
+          <li>
+            <div class="seguranca">
+              <p class="titleseguranca">Segurança</p>
+              <a href="#" class="nav-item nav-item-inactive">
+                <i class="fa-solid fa-shield-alt card-icon"></i>
+                <span class="box3">Controle de Acesso</span>
+              </a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Sistema -->
+      <ul>
+        <li>
+          <div class="sistema">
+            <span class="box3">
+              <button class="butonsistema" (click)="onLogout()">
+                <i class="fa-solid fa-sign-out-alt card-icon"></i>
+                Sair do Sistema
+              </button>
+            </span>
+          </div>
+        </li>
+      </ul>
+    </aside>
+  </div>
+</body>
