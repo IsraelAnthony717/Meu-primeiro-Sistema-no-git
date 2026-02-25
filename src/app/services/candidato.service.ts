@@ -1,29 +1,43 @@
-import { HttpClient, HttpParams } from '@angular/common/http';
 import { Injectable } from '@angular/core';
+import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
-import { Candidato, CandidatoStats } from '../shared/interfaces/candidato.interface';
-import { environment } from '../environments/environment';
+import { Candidato } from '../admcandidato/admcandidato';
 
-@Injectable({ providedIn: 'root' })
+@Injectable({
+  providedIn: 'root'
+})
 export class CandidatoService {
-  private api = environment.apiUrl;
+
+  // URL do backend Node.js
+  private readonly API_URL = 'http://localhost:3000/api/candidatos';
 
   constructor(private http: HttpClient) {}
 
+  /* =========================
+     GET — LISTAR CANDIDATOS
+  ========================= */
   getCandidatos(): Observable<Candidato[]> {
-    return this.http.get<Candidato[]>(`${this.api}/candidatos`);
+    return this.http.get<Candidato[]>(this.API_URL);
   }
 
-  getStats(): Observable<CandidatoStats> {
-    return this.http.get<CandidatoStats>(`${this.api}/candidatos/stats`);
+  /* =========================
+     POST — CRIAR CANDIDATO
+  ========================= */
+  criarCandidato(candidato: Candidato): Observable<Candidato> {
+    return this.http.post<Candidato>(this.API_URL, candidato);
   }
 
-  searchCandidatos(query: string): Observable<Candidato[]> {
-    let params = new HttpParams().set('q', query || '');
-    return this.http.get<Candidato[]>(`${this.api}/candidatos/search`, { params });
+  /* =========================
+     PUT — ATUALIZAR
+  ========================= */
+  atualizarCandidato(id: number, candidato: Partial<Candidato>): Observable<Candidato> {
+    return this.http.put<Candidato>(`${this.API_URL}/${id}`, candidato);
   }
 
-  createCandidato(candidato: Candidato): Observable<Candidato> {
-    return this.http.post<Candidato>(`${this.api}/candidatos`, candidato);
+  /* =========================
+     DELETE — REMOVER
+  ========================= */
+  removerCandidato(id: number): Observable<void> {
+    return this.http.delete<void>(`${this.API_URL}/${id}`);
   }
 }

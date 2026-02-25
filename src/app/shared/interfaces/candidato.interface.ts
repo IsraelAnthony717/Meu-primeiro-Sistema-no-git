@@ -1,14 +1,8 @@
-export interface Candidato {
+export interface Candidate {
   nome: string;
-  status: string;
-  partidoSigla: string;
-  partidoNome: string;
-  descricao: string;
+  partido: string;
+  sigla: string;
+  biografia: string;
   tags: string[];
-  avatar: string; // Pode ser um URL ou uma inicial
-}
-
-export interface CandidatoStats {
-  totalRegistrados: number;
-  totalPartidos: number;
+  avatar?: string;
 }
