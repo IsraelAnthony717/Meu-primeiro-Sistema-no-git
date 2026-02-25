@@ -1,4 +1,4 @@
-import { Injectable } from '@angular/core';
+/*import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
 import { HeaderStatistic } from '../models/header-statistic.model';
@@ -19,3 +19,4 @@ export class HeaderEstatisticasService {
     return this.http.put<HeaderStatistic>(`${this.apiUrl}/scope`, { scope });
   }
 }
+*/

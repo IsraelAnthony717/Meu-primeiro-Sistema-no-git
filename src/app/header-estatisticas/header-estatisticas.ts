@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+/*import { Component, OnInit } from '@angular/core';
 import { HeaderEstatisticasService } from '../services/header-estatisticas.service';
 import { HeaderStatistic } from '../models/header-statistic.model';
 
@@ -37,3 +37,4 @@ export class HeaderEstatisticasComponent implements OnInit {
     });
   }
 }
+*/

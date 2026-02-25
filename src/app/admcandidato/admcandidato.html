@@ -1,0 +1,103 @@
+
+
+<div class="wrapper">
+
+  <div class="top">
+    <div class="title">
+      <h1>Lista Oficial de Candidatos</h1>
+      <p>
+        Gerencie e visualize os perfis dos candidatos registrados.
+        Contagem de votos oculta até liberação oficial.
+      </p>
+    </div>
+
+    <div class="search">
+      <input type="search" placeholder="Buscar candidato ou partido..." [(ngModel)]="searchQuery" (input)="onSearch()" />
+    </div>
+    <button class="primary" (click)="addNewCandidato()">+ Novo Candidato</button>
+  </div>
+
+  <div class="cards">
+    <div class="card small">
+      <div>
+        <h4>Total Registrados <i class="fa-solid fa-user"></i></h4>
+        <span class="io">{{ candidatoStats?.totalRegistrados }}</span>
+      </div>
+    </div>
+
+    <div class="card small">
+
+      <div>
+        <h4>Partidos <i class="fa-solid fa-flag"></i></h4>
+        <span class="io">{{ candidatoStats?.totalPartidos }}</span>
+      </div>
+    </div>
+
+    <div class="secure">
+      <div class="shield"><i class="fa-solid fa-shield-alt "></i></div>
+      <div>
+        <h3>Modo Seguro Ativo</h3>
+        <p>
+          Visualização de votos desabilitada para todos os usuários
+          exceto Líder Máximo.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="newCandidateFormVisible" class="new-candidato-form">
+    <h3>Novo Candidato</h3>
+    <label>Nome: <input [(ngModel)]="newCandidate.nome"></label>
+    <div class="error" *ngIf="nameError">{{ nameError }}</div>
+    <label>Sigla do Partido: <input [(ngModel)]="newCandidate.partidoSigla"></label>
+    <label>Nome do Partido: <input [(ngModel)]="newCandidate.partidoNome"></label>
+    <label>Status: <input [(ngModel)]="newCandidate.status"></label>
+    <label>Avatar: <input [(ngModel)]="newCandidate.avatar"></label>
+    <label>Descrição: <textarea [(ngModel)]="newCandidate.descricao"></textarea></label>
+    <div class="form-buttons">
+      <button class="primary" (click)="saveNewCandidato()" [disabled]="saving">
+        <span *ngIf="!saving">Salvar</span>
+        <span *ngIf="saving">Salvando...</span>
+      </button>
+      <button class="secondary" (click)="cancelNewCandidato()" [disabled]="saving">Cancelar</button>
+    </div>
+  </div>
+  <div class="grid">
+
+    <div class="card" *ngFor="let candidato of candidatos">
+      <div>
+        <div class="header">
+          <div class="avatar">{{ candidato.avatar }}</div>
+
+          <div class="info">
+            <div class="name-row">
+              <div class="name">{{ candidato.nome }}</div>
+              <div class="status">{{ candidato.status }}</div>
+            </div>
+
+            <div class="party">
+              <span [class]="candidato.partidoSigla.toLowerCase()">{{ candidato.partidoSigla }}</span>
+              {{ candidato.partidoNome }}
+            </div>
+          </div>
+        </div>
+
+        <p class="desc">
+          {{ candidato.descricao }}
+        </p>
+
+        <div class="tags">
+          <span *ngFor="let tag of candidato.tags">{{ tag }}</span>
+        </div>
+      </div>
+
+      <div class="footer">
+        <div class="lock"><i class="fa-solid fa-lock"></i></div>
+        <h4 class="io">CONTAGEM BLOQUEADA</h4>
+        <p>Aguardando liberação oficial do CNE</p>
+      </div>
+    </div>
+
+  </div>
+
+</div>

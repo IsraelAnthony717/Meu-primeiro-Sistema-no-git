@@ -1,0 +1,456 @@
+
+
+/* CONTAINER */
+.wrapper{
+  padding:25px;
+  max-width:1300px;
+  margin:auto;
+  margin-left:  60px;
+
+}
+
+/* TOPO */
+.top{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:20px;
+}
+
+.title h1{
+  font-size:25px;
+  font-weight:600;
+  margin-bottom:10px;
+  color: #fff;
+}
+
+.title p{
+  max-width:600px;
+  color: rgba(245, 245, 245, 0.644);
+  line-height:1.5;
+}
+
+/* SEARCH */
+.search{
+  position:relative;
+  min-width:320px;
+}
+
+.search input{
+  width:100%;
+  padding:12px 5px;
+  border-radius:10px;
+  border:1px solid rgba(255, 255, 255, 0.438);
+  background:#202c42;
+  color:#fff;
+  outline:none;
+}
+
+.search::before{
+
+  position:absolute;
+  left:14px;
+  top:50%;
+  transform:translateY(-50%);
+  opacity:.6;
+}
+
+/* CARDS */
+.cards{
+  margin-left: 180px;
+  margin-top:35px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+
+.card{
+
+  padding:20px 20px;
+  border:1px solid rgba(255, 255, 255, 0.151);
+  display:flex;
+  align-items:center;
+  border-radius: 10px;
+  gap:15px;
+}
+
+.card.small{
+  max-width:390px;
+  background-color: #202c42;
+}
+.fa-user, .fa-flag{
+  font-size: 50px;
+  color: rgba(240, 255, 255, 0.205);
+
+}
+.io {
+  color: #dfdfdf;
+}
+
+.icon{
+  width:42px;
+  height:42px;
+  border-radius:12px;
+  background:rgba(255,255,255,0.08);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:20px;
+}
+
+.card h4{
+  font-size:13px;
+  color:rgba(255, 255, 255, 0.733);
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+
+.card span{
+  font-size:28px;
+  font-weight:700;
+  display:block;
+  margin-top:6px;
+}
+
+/* FORMULÁRIO DE NOVO CANDIDATO */
+.new-candidato-form {
+  background: rgba(255,255,255,0.04);
+  padding: 18px;
+  border-radius: 14px;
+  margin-bottom: 16px;
+}
+
+.new-candidato-form h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #fff;
+}
+
+.new-candidato-form label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #e5e7eb;
+}
+
+.new-candidato-form input,
+.new-candidato-form textarea {
+  width: 100%;
+  background: #0b1220;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 10px;
+  padding: 10px 14px;
+  color: #e5e7eb;
+  outline: none;
+}
+
+.new-candidato-form textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.new-candidato-form .form-buttons {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+.new-candidato-form .error {
+  color: #f87171;
+  font-size: 13px;
+  margin-top: -6px;
+  margin-bottom: 8px;
+}
+
+/* MODO SEGURO */
+.secure{
+
+  background:linear-gradient(180deg,#202c42,#1b263a);
+  border-radius:14px;
+  border:1px solid rgba(255, 255, 255, 0.541);
+  padding:24px;
+  display:flex;
+  align-items:flex-start;
+  gap:18px;
+}
+
+.secure .shield{
+  width:46px;
+  height:46px;
+  border-radius:5px;
+  background:rgba(245,179,1,.15);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:22px;
+  border: 1px solid orange;
+  color:rgba(255, 255, 255, 0.637);
+}
+
+.secure h3{
+  color:rgba(243, 149, 9, 0.87);
+  font-size:18px;
+  margin-bottom:6px;
+}
+.fa-shield-alt{
+  color: orange;
+}
+.secure p{
+  color:rgba(255, 255, 255, 0.356);
+  line-height:1.5;
+  font-size:14px;
+}
+
+/* RESPONSIVO */
+@media(max-width:900px){
+  .top{
+    flex-direction:column;
+  }
+
+  .search{
+    width:100%;
+  }
+
+  .card.small{
+    max-width:90%;
+
+
+  }
+  h1{
+    color: #fff;
+  }
+}
+
+@media(max-width:500px){
+  .wrapper{
+    padding:24px;
+  }
+
+  .title h1{
+    font-size:26px;
+  }
+  .cards{
+    margin-left: none;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+body{
+  background:#0c1424;
+    margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+/* CONTAINER */
+.container{
+  max-width:1000px;
+  margin:auto;
+  padding:20px 10px;
+  width:100%;
+
+
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:24px;
+}
+
+/* CARD */
+.card{
+  background:linear-gradient(180deg,#1a2437,#1f2b40);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:18px;
+  padding:24px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  min-height:480px;
+  transition:.3s ease;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+/* HEADER */
+.header{
+  display:flex;
+  gap:16px;
+  align-items:flex-start;
+}
+
+.avatar{
+  width:70px;
+  height:70px;
+  border-radius:50%;
+  background:linear-gradient(135deg,#f5f3c4,#b7c7a3);
+}
+
+.info{
+  flex:1;
+}
+
+.name-row{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.name{
+  font-size:18px;
+  font-weight:700;
+  color:white;
+}
+
+.status{
+  margin-left:auto;
+  background:rgba(45,212,191,.15);
+  color:#2dd4bf;
+  padding:4px 10px;
+  border-radius:8px;
+  font-size:12px;
+  font-weight:600;
+}
+
+/* PARTY */
+.party{
+  margin-top:6px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  color:#9aa4b2;
+  font-size:14px;
+}
+
+.party span{
+  width:22px;
+  height:22px;
+  border-radius:4px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:11px;
+  font-weight:700;
+  color:#fff;
+}
+
+.pdu{ background:#2563eb; }
+.ad{ background:#dc2626; }
+.fr{ background:#ca8a04; }
+
+/* TEXTO */
+.desc{
+  margin-top:18px;
+  color:#9aa4b2;
+  line-height:1.6;
+  font-size:14px;
+}
+
+/* TAGS */
+.tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:20px;
+  font-size:13px;
+  color:#cbd5e1;
+}
+
+/* FOOTER */
+.footer{
+  background-color:#121824;
+  margin-top:30px;
+  padding:18px;
+  border-top:1px solid rgb(58,58,58);
+  text-align:center;
+  border-radius:0 0 18px 18px;
+}
+
+.lock{
+  width:44px;
+  height:44px;
+  margin:auto;
+  border-radius:50%;
+  background:rgba(245,179,1,.15);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#f5b301;
+  font-size:20px;
+  margin-bottom:12px;
+}
+
+.footer h4{
+  font-size:14px;
+  letter-spacing:1px;
+  color:#dfdfdf;
+}
+
+.footer p{
+  margin-top:4px;
+  font-size:12px;
+  color:#9aa4b2;
+}
+
+/*  RESPONSIVO  */
+
+/* Tablet */
+@media(max-width:992px){
+  .container{
+    padding:30px 15px;
+  }
+}
+
+/* Mobile */
+@media(max-width:600px){
+
+  .grid{
+    grid-template-columns:1fr;
+  }
+
+  .card{
+    min-height:auto;
+  }
+
+  .header{
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+  }
+
+  .name-row{
+    justify-content:center;
+  }
+
+  .status{
+    margin-left:0;
+  }
+
+  .party{
+    justify-content:center;
+  }
+
+}

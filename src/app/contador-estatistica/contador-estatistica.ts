@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+/*import { Component, OnInit } from '@angular/core';
 import { ContadorEstatisticaService } from '../services/contador-estatistica.service';
 import { StatisticCard } from '../models/statistic-card.model';
 
@@ -18,3 +18,4 @@ export class ContadorEstatisticaComponent implements OnInit {
     });
   }
 }
+*/

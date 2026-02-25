@@ -1,0 +1,92 @@
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<div class="page-container">
+  <div class="header">
+      <div>
+          <h1>Gestão e Listagem de Eleitores</h1>
+          <p>Base de dados unificada nacional</p>
+      </div>
+      <div class="sync">SINCRONIZAÇÃO EM TEMPO REAL</div>
+  </div>
+
+  <div class="dashboard-card">
+    <div class="item">
+      <div class="icon">
+        <i class="fa-solid fa-users"></i>
+      </div>
+      <div>
+        <span class="label">TOTAL REGISTRADOS</span>
+        <h2>{{ eleitorStats?.totalRegistrados | number }}</h2>
+      </div>
+    </div>
+    <div class="divider"></div>
+    <div class="item">
+      <div>
+        <span class="label">TOTAL VOTOU</span>
+        <h2>{{ eleitorStats?.totalVotou | number }}</h2>
+      </div>
+      <div class="icon blue">
+        <i class="fa-solid fa-user"></i>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+      <div class="controls">
+          <input placeholder="Buscar por Nome, BI ou Município..." [(ngModel)]="searchQuery" (input)="onSearch()">
+          <select [(ngModel)]="selectedProvincia" (change)="onProvinciaChange()">
+              <option *ngFor="let provincia of provincias" [value]="provincia">{{ provincia }}</option>
+          </select>
+          <button class="secondary" (click)="toggleAdvancedFilters()">Filtros Avançados</button>
+          <button class="primary" (click)="addNewRegistro()">+ Novo Registro</button>
+      </div>
+      <div *ngIf="showAdvancedFilters" class="advanced-filters">
+          <label>
+              Município: <input [(ngModel)]="municipioFilter" (input)="onSearch()" placeholder="Município">
+          </label>
+          <label>
+              Status:
+              <select [(ngModel)]="statusFilter" (change)="onSearch()">
+                  <option value="">Todos</option>
+                  <option value="Votou">Votou</option>
+                  <option value="Pendente">Pendente</option>
+              </select>
+          </label>
+      </div>
+      <div *ngIf="newEleitorFormVisible" class="new-eleitor-form">
+        <h3>Novo eleitor</h3>
+        <label>Nome completo: <input [(ngModel)]="newEleitor.nomeCompleto"></label>
+        <label>BI: <input [(ngModel)]="newEleitor.bi" (input)="biError='' "></label>
+        <div class="error" *ngIf="biError">{{ biError }}</div>
+        <label>Província: <input [(ngModel)]="newEleitor.provincia"></label>
+        <button (click)="saveNewEleitor()" class="primary" [disabled]="saving">
+          <span *ngIf="!saving">Salvar</span>
+          <span *ngIf="saving">Salvando...</span>
+        </button>
+        <button (click)="cancelNewEleitor()" class="secondary" [disabled]="saving">Cancelar</button>
+      </div>
+      <table class="table">
+          <thead>
+              <tr>
+                  <th>ELEITOR / NOME COMPLETO</th>
+                  <th>BI (IDENTIDADE)</th>
+                  <th>PROVÍNCIA</th>
+              </tr>
+          </thead>
+          <tbody>
+              <tr *ngFor="let eleitor of eleitores">
+                  <td class="user">
+                      <div class="avatar">
+                        {{ getIniciais(eleitor.nomeCompleto) }}
+                      </div>
+                      {{ eleitor.nomeCompleto }}
+                  </td>
+                  <td>{{ eleitor.bi }}</td>
+                  <td class="clickable-province" (click)="selectProvincia(eleitor.provincia)">{{ eleitor.provincia }}</td>
+              </tr>
+          </tbody>
+      </table>
+      <div class="footer">
+          <div>Mostrando 1-{{ eleitores.length }} de {{ eleitorStats?.totalRegistrados | number }} resultados</div>
+      </div>
+  </div>
+</div>

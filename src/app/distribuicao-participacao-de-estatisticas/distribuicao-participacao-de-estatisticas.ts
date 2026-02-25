@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+/*import { Component, OnInit } from '@angular/core';
 import { DistribuicaoParticipacaoEstatisticasService } from '../services/distribuicao-participacao-estatisticas.service';
 import { GenderDistribution } from '../models/gender-distribution.model';
 import { AgeDistribution } from '../models/age-distribution.model';
@@ -24,3 +24,4 @@ export class DistribuicaoParticipacaoEstatisticasComponent implements OnInit {
     });
   }
 }
+*/

@@ -1,4 +1,4 @@
-import { Injectable } from '@angular/core';
+/*import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
 import { VotingFlow } from '../models/voting-flow.model';
@@ -15,3 +15,4 @@ export class FluxoDeEstatisticasService {
     return this.http.get<VotingFlow>(`${this.apiUrl}/${date}`);
   }
 }
+*/

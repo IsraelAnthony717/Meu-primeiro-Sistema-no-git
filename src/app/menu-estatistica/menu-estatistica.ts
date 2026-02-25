@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+/*import { Component, OnInit } from '@angular/core';
 import { MenuEstatisticaService } from '../services/menu-estatistica.service';
 import { UserProfile } from '../models/user-profile.model';
 
@@ -24,3 +24,4 @@ export class MenuEstatisticaComponent implements OnInit {
     });
   }
 }
+*/

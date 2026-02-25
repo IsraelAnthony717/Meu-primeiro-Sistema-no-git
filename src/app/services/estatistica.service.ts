@@ -1,4 +1,4 @@
-import { Injectable } from '@angular/core';
+/*import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
 import { StatisticData } from '../models/statistic-data.model';
@@ -19,3 +19,4 @@ export class EstatisticaService {
     return this.http.get<StatisticData>(`${this.apiUrl}/${id}`);
   }
 }
+*/

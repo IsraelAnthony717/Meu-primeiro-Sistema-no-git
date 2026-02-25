@@ -1,4 +1,4 @@
-import { Injectable } from '@angular/core';
+/*import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
 import { Item } from '../models/item.model';
@@ -31,3 +31,4 @@ export class ItemService {
     return this.http.delete<void>(`${this.apiUrl}/${id}`);
   }
 }
+*/

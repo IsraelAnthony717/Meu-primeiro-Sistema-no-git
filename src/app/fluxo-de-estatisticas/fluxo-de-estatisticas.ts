@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+/*import { Component, OnInit } from '@angular/core';
 import { FluxoDeEstatisticasService } from '../services/fluxo-de-estatisticas.service';
 import { VotingFlow } from '../models/voting-flow.model';
 
@@ -24,3 +24,4 @@ export class FluxoDeEstatisticasComponent implements OnInit {
     });
   }
 }
+*/

@@ -1,4 +1,4 @@
-import { Injectable } from '@angular/core';
+/*import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
 import { GenderDistribution } from '../models/gender-distribution.model';
@@ -20,3 +20,4 @@ export class DistribuicaoParticipacaoEstatisticasService {
     return this.http.get<AgeDistribution>(`${this.apiUrl}/faixa-etaria`);
   }
 }
+*/
