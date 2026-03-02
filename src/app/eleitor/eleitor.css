@@ -1,0 +1,38 @@
+/* Reaproveita o CSS do admin candidato */
+@import '../admcandidato/admcandidato.css';
+
+/* Estilos específicos do eleitor */
+.card-stat {
+  transition: all 0.2s;
+}
+
+.card-stat:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Indicador de seleção */
+.candidato-selecionado {
+  border: 2px solid var(--primary) !important;
+  position: relative;
+}
+
+.candidato-selecionado::after {
+  content: '✓';
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color: var(--primary);
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+/* Animação de confirmação */
+@keyframes confirmacao {
+  0% { transform: scale(0.8); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.card-candidate.p-8 {
+  animation: confirmacao 0.5s ease-out;
+}

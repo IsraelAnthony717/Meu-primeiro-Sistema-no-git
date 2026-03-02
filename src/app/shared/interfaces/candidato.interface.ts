@@ -1,11 +1,12 @@
 export interface Candidato {
+  id?: string | number;
   nome: string;
   status: string;
   partidoSigla: string;
   partidoNome: string;
   descricao: string;
   tags: string[];
-  avatar: string; // Pode ser um URL ou uma inicial
+  avatar: string;
 }
 
 export interface CandidatoStats {

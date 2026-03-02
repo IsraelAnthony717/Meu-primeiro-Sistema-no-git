@@ -11,6 +11,7 @@ import { FormControl, FormGroup, ReactiveFormsModule } from '@angular/forms';
 export class Israelexe5 {
   formulario = new FormGroup({
     email : new FormControl (''),
-    pass : new FormControl ('')
+    pass : new FormControl (''),
+    idade : new FormControl (null)
   });
 }
