@@ -1,0 +1,119 @@
+<!-- Background voting image -->
+<div class="background-overlay"></div>
+
+<!-- Floating particles -->
+<div id="particles" class="particles-container"></div>
+
+<!-- Navigation -->
+<nav class="navbar glass-effect">
+  <div class="navbar-content">
+    <div class="logo-section">
+      <div class="logo-icon">
+        <span class="material-icons-round"><!--how_to_vote--></span>
+      </div>
+      <span class="logo-text">AngoVota</span>
+    </div>
+    <div class="nav-links">
+      <button routerLink="/inicio" class="nav-link">Início</button>
+      <button routerLink="/como" class="nav-link">Como Votar</button>
+      <button routerLink="/didatos" class="nav-link">Candidatos</button>
+      <button routerLink="/resultados" class="nav-link active">Resultados</button>
+    </div>
+    <div class="status-indicator">
+      <span class="status-dot"></span>
+      <span>Sistema Ativo</span>
+    </div>
+  </div>
+</nav>
+
+<!-- Main Content -->
+<main class="main-content">
+  <section class="hero-section">
+    <div class="hero-badge animate-float">
+      <span class="badge-tag">Apuração</span>
+      <span class="badge-text">Resultados preliminares</span>
+    </div>
+    <h1 class="hero-title">
+      Resultados da <span class="text-highlight">Eleição</span>
+    </h1>
+    <p class="hero-description">
+      Acompanhe em tempo real a contagem dos votos. Atualizado a cada 5 minutos.
+    </p>
+  </section>
+
+  <!-- Resultados Cards -->
+  <div class="results-grid">
+    <div class="result-card glass-effect animate-up delay-1">
+      <h3 class="result-candidate">João da Silva</h3>
+      <p class="result-party">Partido A</p>
+      <div class="result-bar">
+        <div class="result-bar-fill" style="width: 45%;"></div>
+      </div>
+      <div class="result-stats">
+        <span>45%</span>
+        <span>2.350 votos</span>
+      </div>
+    </div>
+
+    <div class="result-card glass-effect animate-up delay-2">
+      <h3 class="result-candidate">Maria Santos</h3>
+      <p class="result-party">Partido B</p>
+      <div class="result-bar">
+        <div class="result-bar-fill" style="width: 32%;"></div>
+      </div>
+      <div class="result-stats">
+        <span>32%</span>
+        <span>1.680 votos</span>
+      </div>
+    </div>
+
+    <div class="result-card glass-effect animate-up delay-3">
+      <h3 class="result-candidate">António Costa</h3>
+      <p class="result-party">Partido C</p>
+      <div class="result-bar">
+        <div class="result-bar-fill" style="width: 15%;"></div>
+      </div>
+      <div class="result-stats">
+        <span>15%</span>
+        <span>780 votos</span>
+      </div>
+    </div>
+
+    <div class="result-card glass-effect animate-up delay-4">
+      <h3 class="result-candidate">Ana Pereira</h3>
+      <p class="result-party">Partido D</p>
+      <div class="result-bar">
+        <div class="result-bar-fill" style="width: 8%;"></div>
+      </div>
+      <div class="result-stats">
+        <span>8%</span>
+        <span>420 votos</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Total de votos -->
+  <div class="total-votos glass-effect">
+    <p><strong>Total de votos apurados:</strong> 5.230</p>
+    <p><strong>Seções apuradas:</strong> 87% (42 de 48)</p>
+  </div>
+</main>
+
+<!-- Bottom Nav -->
+<div class="bottom-nav">
+  <div class="bottom-nav-container glass-effect">
+    <button class="nav-item" routerLink="/inicio">
+      <span class="material-icons-round">Início</span>
+    </button>
+    <button class="nav-item" routerLink="/como">
+      <span class="material-icons-round">Como Votar</span>
+    </button>
+    <button class="nav-item" routerLink="/didatos">
+      <span class="material-icons-round">Candidatos</span>
+    </button>
+    <div class="nav-separator"></div>
+    <button class="nav-item active" routerLink="/resultados">
+      <span class="material-icons-round">Resultados</span>
+    </button>
+  </div>
+</div>

@@ -1,0 +1,132 @@
+<!-- Botão que abre o modal -->
+<button class="btn-votar" (click)="openModal()">Votar</button>
+
+<!-- Modal overlay -->
+<div class="modal-overlay" *ngIf="showModal" (click)="closeModal()">
+  <div class="modal-content glass-card" (click)="$event.stopPropagation()">
+    <button class="close-btn" (click)="closeModal()">&times;</button>
+
+    <!-- PASSO 1: CONFIRMAÇÃO -->
+    <div *ngIf="step === 'confirmation'" class="step confirmation-step">
+      <h1 class="title">AngoVota</h1>
+
+      <!-- Lista de candidatos
+      <div class="candidate-list">
+        <div class="candidate-item">
+          <span class="candidate-name">Francisco Viana</span>
+          <span class="party-badge">PPD-ANA</span>
+          <span class="votes">654.3K</span>
+        </div>
+        <div class="candidate-item">
+          <span class="candidate-name">Joana Santos</span>
+          <span class="party-badge">PODEMA</span>
+          <span class="votes">321.1K</span>
+        </div>
+        <div class="candidate-item">
+          <span class="candidate-name">Manuel Fernandes</span>
+          <span class="votes">60</span>
+        </div>
+      </div>-->
+
+      <hr class="divider" />
+
+      <!-- Caixa de confirmação -->
+      <div class="confirmation-box glass-card">
+        <h2 class="subtitle">Confirmar seu voto</h2>
+        <p class="confirmation-text">
+          Você está prestes a votar em <strong>Manuel Fernandes</strong>.<br />
+          Esta ação não pode ser desfeita.
+        </p>
+
+        <div class="candidate-details">
+          <div class="detail-row">
+            <span class="detail-label">Candidato:</span>
+            <span class="detail-value">Manuel Fernandes</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Partido:</span>
+            <span class="detail-value">PNSA</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Número:</span>
+            <span class="detail-value number">9</span>
+          </div>
+        </div>
+
+       <!-- <button class="btn-confirm" (click)="confirmVote()">Confirmar</button>-->
+      </div>
+
+      <hr class="divider" />
+
+      <!-- Botões Cancelar / Confirmar Voto -->
+      <div class="action-row">
+        <button class="btn-cancel" (click)="closeModal()">Cancelar</button>
+        <button class="btn-confirm" (click)="confirmVote()">Confirmar Voto</button>
+      </div>
+
+      <hr class="divider" />
+
+      <!-- Seção "Seu voto está para"
+      <div class="vote-summary">
+        <p class="summary-label">Seu voto está para:</p>
+        <p class="summary-value">432.1K</p>
+        <button class="btn-confirm" (click)="confirmVote()">Confirmar Voto</button>
+      </div>-->
+    </div>
+
+    <!-- PASSO 2: SUCESSO -->
+    <div *ngIf="step === 'success'" class="step success-step">
+      <h1 class="title">AngoVota</h1>
+
+      <!-- Lista de candidatos com links [Votar]
+      <div class="candidate-list">
+        <div class="candidate-item">
+          <span class="candidate-name">Francisco Viana</span>
+          <span class="party-badge">PPD-ANA</span>
+          <span class="votes">654.3K</span>
+          <a href="#" class="vote-link">[Votar]</a>
+        </div>
+        <div class="candidate-item">
+          <span class="candidate-name">Joana Santos</span>
+          <span class="party-badge">PODEMA</span>
+          <span class="votes">321.1K</span>
+          <a href="#" class="vote-link">[Votar]</a>
+        </div>
+        <div class="candidate-item">
+          <span class="candidate-name">Manuel Fernandez</span>
+          <span class="party-badge">PNSA</span>
+          <span class="votes">9</span>
+          <a href="#" class="vote-link">[Votar]</a>
+        </div>
+      </div>-->
+
+      <hr class="divider" />
+
+      <!-- Mensagem de sucesso -->
+      <div class="success-message glass-card">
+        <div class="success-icon">✓</div>
+        <h2 class="success-title">Voto Registrado!</h2>
+        <p class="success-text">
+          Seu voto foi registrado com sucesso no sistema eleitoral. Obrigado por exercer seu direito democrático.
+        </p>
+        <button class="btn-confirm" (click)="finish()">Confirmar Voto</button>
+      </div>
+
+      <hr class="divider" />
+
+      <!--<p class="process-concluded"><strong>Processo Concluído</strong></p>-->
+
+      <hr class="divider" />
+
+      <!-- Rodapé institucional -->
+      <footer class="modal-footer">
+        <p>AngoVota <br /> © 2027 Comissão Nacional Eleitoral</p>
+        <nav>
+          <a href="#">Privacidade</a> |
+          <a href="#">Termos</a> |
+          <a href="#">Suporte</a>
+        </nav>
+      </footer>
+    </div>
+  </div>
+</div>

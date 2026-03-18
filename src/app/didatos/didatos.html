@@ -1,0 +1,107 @@
+<!-- Background voting image -->
+<div class="background-overlay"></div>
+
+<!-- Floating particles -->
+<div id="particles" class="particles-container"></div>
+
+<!-- Navigation -->
+<nav class="navbar glass-effect">
+  <div class="navbar-content">
+    <div class="logo-section">
+      <div class="logo-icon">
+        <span class="material-icons-round"><!--how_to_vote--></span>
+      </div>
+      <span class="logo-text">AngoVota</span>
+    </div>
+    <div class="nav-links">
+      <button routerLink="/inicio" class="nav-link">Início</button>
+      <button routerLink="/como" class="nav-link">Como Votar</button>
+      <button routerLink="/didatos" class="nav-link active">Candidatos</button>
+      <button routerLink="/resultados" class="nav-link">Resultados</button>
+    </div>
+    <div class="status-indicator">
+      <span class="status-dot"></span>
+      <span>Sistema Ativo</span>
+    </div>
+  </div>
+</nav>
+
+<!-- Main Content -->
+<main class="main-content">
+  <section class="hero-section">
+    <div class="hero-badge animate-float">
+      <span class="badge-tag">Eleição 2027</span>
+      <span class="badge-text">Conheça os candidatos</span>
+    </div>
+    <h1 class="hero-title">
+      Nossos <span class="text-highlight">Candidatos</span>
+    </h1>
+    <p class="hero-description">
+      Veja abaixo a lista completa dos candidatos registrados para a eleição presidencial de 2027.
+    </p>
+  </section>
+
+  <!-- Candidates Grid -->
+  <div class="candidates-grid">
+    <div class="candidate-card glass-effect animate-up delay-1">
+      <div class="candidate-photo">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Candidato">
+      </div>
+      <h3 class="candidate-name">João da Silva</h3>
+      <p class="candidate-party">Partido A</p>
+      <p class="candidate-number">Nº 13</p>
+      <button class="btn btn-small btn-primary">Ver detalhes</button>
+    </div>
+
+    <div class="candidate-card glass-effect animate-up delay-2">
+      <div class="candidate-photo">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Candidata">
+      </div>
+      <h3 class="candidate-name">Maria Santos</h3>
+      <p class="candidate-party">Partido B</p>
+      <p class="candidate-number">Nº 24</p>
+      <button class="btn btn-small btn-primary">Ver detalhes</button>
+    </div>
+
+    <div class="candidate-card glass-effect animate-up delay-3">
+      <div class="candidate-photo">
+        <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Candidato">
+      </div>
+      <h3 class="candidate-name">António Costa</h3>
+      <p class="candidate-party">Partido C</p>
+      <p class="candidate-number">Nº 07</p>
+      <button class="btn btn-small btn-primary">Ver detalhes</button>
+    </div>
+
+    <div class="candidate-card glass-effect animate-up delay-4">
+      <div class="candidate-photo">
+        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Candidata">
+      </div>
+      <h3 class="candidate-name">Ana Pereira</h3>
+      <p class="candidate-party">Partido D</p>
+      <p class="candidate-number">Nº 31</p>
+      <button class="btn btn-small btn-primary">Ver detalhes</button>
+    </div>
+
+    <!-- Mais candidatos podem ser adicionados -->
+  </div>
+</main>
+
+<!-- Bottom Nav -->
+<div class="bottom-nav">
+  <div class="bottom-nav-container glass-effect">
+    <button class="nav-item" routerLink="/inicio">
+      <span class="material-icons-round">Início</span>
+    </button>
+    <button class="nav-item" routerLink="/como">
+      <span class="material-icons-round">Como Votar</span>
+    </button>
+    <button class="nav-item active" routerLink="/didatos">
+      <span class="material-icons-round">Candidatos</span>
+    </button>
+    <div class="nav-separator"></div>
+    <button class="nav-item" routerLink="/resultados">
+      <span class="material-icons-round">Resultados</span>
+    </button>
+  </div>
+</div>
